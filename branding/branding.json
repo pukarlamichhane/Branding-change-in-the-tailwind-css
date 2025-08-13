@@ -1,0 +1,125 @@
+{
+  "default": "brand1",
+  "brands": {
+    "brand1": {
+      "primary": "#3b82f6",
+      "secondary": "#64748b",
+      "accent": "#f59e0b",
+      "tertiary": "#10b981"
+    },
+    "brand2": {
+      "primary": "#dc2626",
+      "secondary": "#374151",
+      "accent": "#7c3aed",
+      "tertiary": "#059669"
+    },
+    "brand3": {
+      "primary": "#16a34a",
+      "secondary": "#6b7280",
+      "accent": "#ea580c",
+      "tertiary": "#0891b2"
+    },
+    "brand4": {
+      "primary": "#7c2d12",
+      "secondary": "#4b5563",
+      "accent": "#c2410c",
+      "tertiary": "#0f766e"
+    },
+    "brand5": {
+      "primary": "#a21caf",
+      "secondary": "#52525b",
+      "accent": "#facc15",
+      "tertiary": "#1f2937"
+    },
+    "corporate": {
+      "primary": "#1e40af",
+      "secondary": "#374151",
+      "accent": "#f59e0b",
+      "tertiary": "#065f46"
+    },
+    "startup": {
+      "primary": "#ec4899",
+      "secondary": "#6b7280",
+      "accent": "#06b6d4",
+      "tertiary": "#7c3aed"
+    },
+    "healthcare": {
+      "primary": "#0369a1",
+      "secondary": "#64748b",
+      "accent": "#059669",
+      "tertiary": "#0891b2"
+    },
+    "education": {
+      "primary": "#7c3aed",
+      "secondary": "#6b7280",
+      "accent": "#f59e0b",
+      "tertiary": "#0d9488"
+    },
+    "ecommerce": {
+      "primary": "#dc2626",
+      "secondary": "#374151",
+      "accent": "#f59e0b",
+      "tertiary": "#059669"
+    },
+    "finance": {
+      "primary": "#1f2937",
+      "secondary": "#6b7280",
+      "accent": "#3b82f6",
+      "tertiary": "#059669"
+    },
+    "food": {
+      "primary": "#ea580c",
+      "secondary": "#78716c",
+      "accent": "#facc15",
+      "tertiary": "#16a34a"
+    },
+    "travel": {
+      "primary": "#0891b2",
+      "secondary": "#64748b",
+      "accent": "#f59e0b",
+      "tertiary": "#7c3aed"
+    },
+    "gaming": {
+      "primary": "#a21caf",
+      "secondary": "#4b5563",
+      "accent": "#06b6d4",
+      "tertiary": "#dc2626"
+    },
+    "luxury": {
+      "primary": "#000000",
+      "secondary": "#404040",
+      "accent": "#fbbf24",
+      "tertiary": "#6b7280"
+    },
+    "nature": {
+      "primary": "#166534",
+      "secondary": "#78716c",
+      "accent": "#a3a3a3",
+      "tertiary": "#0369a1"
+    },
+    "sunset": {
+      "primary": "#ea580c",
+      "secondary": "#dc2626",
+      "accent": "#fbbf24",
+      "tertiary": "#7c2d12"
+    },
+    "ocean": {
+      "primary": "#0891b2",
+      "secondary": "#0369a1",
+      "accent": "#06b6d4",
+      "tertiary": "#1e40af"
+    },
+    "forest": {
+      "primary": "#166534",
+      "secondary": "#15803d",
+      "accent": "#facc15",
+      "tertiary": "#064e3b"
+    },
+    "minimal": {
+      "primary": "#000000",
+      "secondary": "#737373",
+      "accent": "#d4d4d4",
+      "tertiary": "#404040"
+    }
+  }
+}
